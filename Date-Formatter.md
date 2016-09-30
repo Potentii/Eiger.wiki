@@ -38,3 +38,25 @@ Returns a string representation of the date as DD/MM
 <br><br>
 
 
+
+## df.asShortTime(date)
+
+Returns a string representation of the date as HH:mm:ss
+
+***
+
+* ***date*** - _Date_ - The date to be formatted
+<br><br>
+
+
+
+## df.asShorterTime(date)
+
+Returns a string representation of the date as HH:mm
+
+***
+
+* ***date*** - _Date_ - The date to be formatted
+<br><br>
+
+
