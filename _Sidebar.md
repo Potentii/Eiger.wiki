@@ -2,3 +2,4 @@
 * [SPA](https://github.com/Potentii/Eiger/wiki/SPA)
 * [Snackbar](https://github.com/Potentii/Eiger/wiki/Snackbar)
 * [Date Formatter](https://github.com/Potentii/Eiger/wiki/Date-Formatter)
+* [Dialogger](https://github.com/Potentii/Eiger/wiki/Dialogger)
