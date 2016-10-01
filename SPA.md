@@ -15,11 +15,11 @@ It's necessary to subscribe/add the page using this method in order to make it n
 ***
 
 * ***page*** - _Page_ - A Page object that stores all information about a document section
-* ***load\_action(page\_name, params)*** - _fn|fn[]_ - The callback function (or an array of functions) that will be called every time user navigates to this page
- * ***page\_name*** - _string_ - The current page's name
+* ***load\_action(page, params)*** - _fn|fn[]_ - The callback function (or an array of functions) that will be called every time user navigates to this page
+ * ***page*** - _Page_ - The current page obejct
  * ***params*** - _object_ - The data sent to this page
-* ***unload\_action(page\_name)*** - _fn|fn[]_ - The callback function (or an array of functions) that will be called every time user lefts this page
- * ***page\_name*** - _string_ - The page's name
+* ***unload\_action(page)*** - _fn|fn[]_ - The callback function (or an array of functions) that will be called every time user lefts this page
+ * ***page*** - _Page_ - The page obejct
 
 ***
 
@@ -67,8 +67,8 @@ Defines an action (or a group of actions) to be executed when user navigate to a
 ***
 
 * ***page\_name*** - _string_ - The page's name
-* ***action(page\_name, params)*** - _fn|fn[]_ - A function (or functions) that will be called every time user navigates to this page
- * ***page\_name*** - _string_ - The current page's name
+* ***action(page, params)*** - _fn|fn[]_ - A function (or functions) that will be called every time user navigates to this page
+ * ***page*** - _Page_ - The current page object
  * ***params*** - _object_ - The data sent to this page
 
 ***
@@ -90,8 +90,8 @@ Defines an action (or a group of actions) to be executed when user left a given 
 ***
 
 * ***page\_name*** - _string_ - The page's name
-* ***action(page\_name)*** - _fn|fn[]_ - A function (or functions) that will be called every time user lefts this page
- * ***page\_name*** - _string_ - The page's name
+* ***action(page)*** - _fn|fn[]_ - A function (or functions) that will be called every time user lefts this page
+ * ***page*** - _Page_ - The page object
 
 ***
 
@@ -172,7 +172,7 @@ Retrieves all pages
 
 
 
-## constructor(name, id)
+## constructor(name)
 
 Instantiate a new Page object
 
@@ -183,7 +183,9 @@ Instantiate a new Page object
 
 
 
+## getDOM()
 
-
+Retrives the html element of this page
+<br><br>
 
 
