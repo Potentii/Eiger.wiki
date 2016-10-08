@@ -31,7 +31,7 @@ dialogger.subscribe(new Dialog('user-picker'));
  
 
 
-## dialogger.open(dialog\_name, params)
+## dialogger.open(dialog\_name, params, onQuickDismiss)
 
 Opens a new dialog, passing a parameter optionally
 
@@ -39,6 +39,7 @@ Opens a new dialog, passing a parameter optionally
 
 * ***dialog\_name*** - _string_ - The dialog's name
 * ***params*** - _object_ - A serialized data that will be passed into the dialog's open listener
+* ***onQuickDismiss*** - _fn_ - A dismiss listener that will be called once when the user closes this dialog. It's not a permanent listener
 
 ***
 To open a new dialog:
@@ -50,13 +51,25 @@ Opening the same dialog, but passing some parameters this time:
 ``` javascript
 dialogger.open('user-picker', {id: 3});
 ```
+
+Opening again, and setting a parameter and a 'quick dismiss' listener:
+``` javascript
+dialogger.open('user-picker', {id: 3, key: 'c'}, function(dialog, status, params){
+    console.log('The user closed the dialog, and the output was: ' + params);
+});
+```
 <br><br>
 
 
 
-## dialogger.dismiss()
+## dialogger.dismiss(status, params)
 
 Closes the current dialog
+
+***
+
+* ***status*** - _number_ - The dismissing status of this dialog, you could use one of the predefined status(DIALOG_STATUS_NEGATIVE, DIALOG_STATUS_NEUTRAL, or DIALOG_STATUS_POSITIVE)
+* ***params*** - _object_ - The parameters that will be passed to all dismiss listeners
 <br><br>
 
 
