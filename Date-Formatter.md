@@ -8,7 +8,7 @@
 
 ## df.asMysqlDatetime(date)
 
-Returns a string representation of the date as the MySQL datetime format (DD-MM-YYYY HH:mm:ss)
+Returns a string representation of the date as the MySQL datetime format (YYYY-MM-DD HH:mm:ss)
 
 ***
 
@@ -19,7 +19,18 @@ Returns a string representation of the date as the MySQL datetime format (DD-MM-
 
 ## df.asMysqlDate(date)
 
-Returns a string representation of the date as the MySQL datetime format, but it ignores the time portion (DD-MM-YYYY)
+Returns a string representation of the date as the MySQL datetime format, but it ignores the time portion (YYYY-MM-DD)
+
+***
+
+* ***date*** - _Date_ - The date to be formatted
+<br><br>
+
+
+
+## df.asFullDate(date)
+
+Returns a string representation of the date as DD/MM/YYYY
 
 ***
 
