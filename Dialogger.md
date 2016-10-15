@@ -83,7 +83,7 @@ Defines an action (or a group of actions) to be executed when the dialog gets op
 * ***dialog\_name*** - _string_ - The dialog's name
 * ***action(dialog, params)*** - _fn|fn[]_ - A function (or functions) that will be called
  * ***dialog*** - _Dialog_ - The opened dialog object
- * ***params*** - _object_ - The data sent to this page
+ * ***params*** - _object_ - The data sent to this dialog
 
 ***
 
@@ -104,14 +104,16 @@ Defines an action (or a group of actions) to be executed when the dialog gets cl
 ***
 
 * ***dialog\_name*** - _string_ - The dialog's name
-* ***action(dialog, params)*** - _fn|fn[]_ - A function (or functions) that will be called
+* ***action(dialog, status, params)*** - _fn|fn[]_ - A function (or functions) that will be called
  * ***dialog*** - _Dialog_ - The opened dialog object
+ * ***status*** - _number_ - The dismissing status
+ * ***params*** - _object_ - The parameters sent when the dialog got dismissed
 
 ***
 
 Assigning an action to the dialog's dismiss event:
 ``` javascript
-dialogger.onDismiss('user-picker', function(dialog){
+dialogger.onDismiss('user-picker', function(dialog, status, params){
    // ...
 });
 ```
