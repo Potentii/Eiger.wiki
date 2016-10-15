@@ -6,7 +6,7 @@
 
 
 
-## snack.show(message, time, [button\_text], [action])
+## snack.open(message, time, [button\_text], [action])
 
 Shows a new snackbar with the given message
 
@@ -30,17 +30,17 @@ When user click on the button, the snackbar is automatically dismissed
 
 In order to show a snackbar without action for 2 seconds:
 ``` javascript
-snack.show('Moved to trash bin', 2000);
+snack.open('Moved to trash bin', 2000);
 ```
 
 The same snackbar using one of predefined periods:
 ``` javascript
-snack.show('Moved to trash bin', snack.TIME_SHORT);
+snack.open('Moved to trash bin', snack.TIME_SHORT);
 ```
 
 To give it an action:
 ``` javascript
-snack.show('Moved to trash bin', snack.TIME_SHORT, 'undo', () => {
+snack.open('Moved to trash bin', snack.TIME_SHORT, 'undo', () => {
    // The user clicked on the action
 });
 ```
