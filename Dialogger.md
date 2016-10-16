@@ -33,7 +33,7 @@ dialogger.subscribe(new Dialog('user-picker'));
 
 ## dialogger.open(dialog\_name, params, onQuickDismiss)
 
-Opens a new dialog, passing a parameter optionally
+Queues up a new dialog, passing a parameter optionally
 
 ***
 
