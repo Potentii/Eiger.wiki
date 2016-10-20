@@ -3,3 +3,4 @@
 * [Snackbar](https://github.com/Potentii/Eiger/wiki/Snackbar)
 * [Date Formatter](https://github.com/Potentii/Eiger/wiki/Date-Formatter)
 * [Dialogger](https://github.com/Potentii/Eiger/wiki/Dialogger)
+* [SRM](https://github.com/Potentii/Eiger/wiki/SRM)
